@@ -21,5 +21,5 @@ I build Arabic-first (RTL) web apps with React, Vite and Tailwind — clean inte
 
 ## Contact · تواصل
 
-- LinkedIn: [kareemmohamed7](https://www.linkedin.com/in/kareemmohamed7)
+- LinkedIn: [kareem-mohamed-00701021a](https://www.linkedin.com/in/kareem-mohamed-00701021a)
 - Open an issue on any repo, or message me on LinkedIn. · تقدر تفتح issue في أي مشروع أو تبعتلي على لينكدإن.
